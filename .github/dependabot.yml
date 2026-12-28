@@ -6,14 +6,9 @@ updates:
       interval: "weekly"
       day: "monday"
       time: "06:00"
-    commit-message:
-      prefix: "build(deps)"
-
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "weekly"
       day: "monday"
       time: "06:00"
-    commit-message:
-      prefix: "ci(deps)"
