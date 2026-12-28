@@ -24,10 +24,10 @@ jobs:
     name: Deploy ${{ github.event.inputs.environment || 'staging' }} environment
     steps:
       - uses: actions/checkout@v7
-      - name: Install Node.js 25
+      - name: Install Node.js 26
         uses: actions/setup-node@v7
         with:
-          node-version: "25"
+          node-version: "26"
           cache: "npm"
       - name: Deploy using wrangler
         uses: cloudflare/wrangler-action@v4
